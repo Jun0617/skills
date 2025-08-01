@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body {
+    width: 100%;
+    height: 100%;
+    min-width: 100vw;
+    font-family:  'Sriracha', 微軟正黑體, cursive;
+    background-color:rgb(253, 255, 236);
+    background-image: url(../images/lemons/LemonBG-content.png);
+}
+
+.container-fluid {
+    margin: 0;
+    padding: 0;
+}
+
+.wrap{
+    min-width: 100vw;
+    display: flex;
+    /*啟用flex*/
+    flex-direction: column;
+    /*設定由上到下排列*/
+    min-height: 100vh;
+    /* 至少佔據可視範圍的整個高度*/  
+}
+
+/* header css */
+
+.header {
+    background-color: #fff;
+    background-image: url(../images/bg/LemonBG.png);
+    width: 100vw;
+    height: 100vh;
+    top: 0px;
+    left: 0px;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.header h1 {
+    color:  rgb(255, 198, 53);
+    width: 28vw;
+    padding-left: 1.5rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 4px solid rgb(255, 198, 53);
+    margin-left: 16.5vw;
+    margin-top: 8vh;
+    font-size: 48px;
+}
+
+.header-content{
+    width: 70vw;
+    margin: 10vh auto;
+}
+
+.header-content .col-md-5{
+    padding-left: 8vw;
+    margin-top: 4vh;
+}
+
+.header-content img{
+    height: 350px;
+    width: 350px;
+    border-radius: 50%;
+    border: 5px dotted rgba(255, 198, 53, 0.75);
+    padding: 0.5rem;
+    margin-left: -6vw;
+}
+
+.header-content .col-md-7{
+    padding-top: 5vh;
+    margin-left: -4vw;
+    padding-right: 6vw;
+}
+
+.header-content p{
+   font-weight: bold;
+   color: rgb(255, 193, 36);
+   font-size: 24px;
+}
+
+.edu{
+    margin-left: 3rem;
+}
+
+/* content-experience */
+.content-experience{
+    width: 100%;
+    margin: 5vh 0;
+    margin-bottom: 3rem;
+}
+
+.work{
+    width: 70vw;
+    margin: 0 auto;
+    font-weight: bold;
+    color: rgb(255, 183, 0);
+    border: 9px dotted rgba(255, 193, 36, 0.685);
+    border-radius: 3rem;
+    padding: 5rem;
+}
+
+.work h1{
+    border-bottom: 3px solid rgb(255, 193, 36);
+    border-left: 20px solid rgb(255, 193, 36);
+    padding-left: 1rem;
+    margin-bottom: 2rem;
+}
+
+.work ul li img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-left: 3rem;
+}
+
+/* content-skill */
+.content-skill{
+    background-image: url(../images/lemons/lemon07.png);
+    background-repeat: no-repeat;
+    background-position: right top;
+    background-size: 15%;
+    color: rgb(255, 183, 0);
+
+}
+
+.skill{
+    width: 70%;
+    margin: 0 auto;
+}
+
+.skill h1{
+    border-bottom: 3px solid rgb(255, 193, 36);
+    border-left: 20px solid rgb(255, 193, 36);
+    padding-left: 1rem;
+    margin: 2rem auto;
+}
+
+.skill .row h3{
+    margin: 0 auto;
+    padding: 1rem;
+    width: 70%;
+    text-align: center;
+    border-bottom: 3px solid rgb(255, 193, 36);
+}
+
+.skill h3{
+    margin: 0 auto;
+    padding: 1rem;
+    width: 50%;
+    text-align: center;
+    border-bottom: 3px solid rgb(255, 193, 36);
+}
+
+.skill-img{
+    width: 50%;
+    margin: 2rem auto;
+    text-align: center;
+}
+
+.hideme{
+    opacity:1;
+}
+
+.skill-img img{
+    width: 4vw;
+    margin: 0.5rem;
+}
+
+
+.content-skill a{
+    width: 20rem;
+    font-size: 1.5rem;
+    padding: 1rem;
+    margin: 3vh auto 10vh;
+    display: block;
+    background-color: rgb(255, 220, 81);
+    border-radius: 5px;
+    text-align: center;
+    color: #9c7800;
+    font-weight: bold;
+}
+
+.content-skill a:hover{
+    color: rgb(119, 157, 168);
+    text-decoration: none;
+}
+
+.click-gif{
+    display: block;
+    margin: 0 auto;
+}
+
+/* footer */
+footer{
+    /* position: fixed; */
+    left: 0;
+    bottom: 0;
+    background-color: #9bc7dd;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 1rem;
+}
+
+footer p{
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
